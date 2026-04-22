@@ -1,0 +1,38 @@
+{
+  "earth": {
+    "europe": [
+      {
+        "name": "Paris",
+        "type": "city",
+        "info": 20
+      },
+      {
+        "name": "Thames",
+        "type": "river",
+        "info": true
+      },
+      {
+        "name": "yyy",
+        "type": "city",
+        "info": null
+      },
+      {
+        "name": "eee",
+        "type": "river",
+        "info": "sss"
+      }
+    ],
+    "america": [
+      "united_states",
+      {
+        "name": "Texas",
+        "type": "state",
+        "info": "j jj"
+      },
+      12, 
+      true,
+      null
+    ]
+  },
+  "mars": {}
+}
