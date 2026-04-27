@@ -122,6 +122,6 @@ def custom_parse(f):
 
 
 if __name__ == "__main__":
-    with open("/Users/zongyuxuan/Desktop/file_load_test/test.json", "r") as f:
+    with open("/Users/zongyuxuan/Desktop/custom_ijson/test.json", "r") as f:
         for prefix, event, value in custom_parse(f):
             print(prefix, ",", event, ",", value)

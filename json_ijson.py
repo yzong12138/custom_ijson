@@ -2,7 +2,7 @@ import json
 
 # ------- naive version: load from all.
 print("------- naive version: load from all:")
-with open("/Users/zongyuxuan/Desktop/file_load_test/test.json", "r") as f:
+with open("/Users/zongyuxuan/Desktop/custom_ijson/test.json", "r") as f:
     data = json.load(f)
 print(data)
 print("\n\n\n")
@@ -16,7 +16,7 @@ import ijson
 print("------- with ijson")
 print("load items of an array --> Here \"earth.europe.item\" selects items of array \"earth.europe\"")
 print("if it is not an array --> Return the select object itself.")
-with open("/Users/zongyuxuan/Desktop/file_load_test/test.json", "r") as f:
+with open("/Users/zongyuxuan/Desktop/custom_ijson/test.json", "r") as f:
     g = ijson.items(f, "earth.europe.item")
     for item in g: 
         print(item)
@@ -24,7 +24,7 @@ print("\n\n\n")
 
 # load the kv of an dict --> Here "earth.europe.item" returns a dict
 print("load the kv of an dict --> Here \"earth.europe.item\" returns a k, v map: ")
-with open("/Users/zongyuxuan/Desktop/file_load_test/test.json", "r") as f:
+with open("/Users/zongyuxuan/Desktop/custom_ijson/test.json", "r") as f:
     g = ijson.kvitems(f, "earth.europe.item")
     for k, v in g: 
         print(k, v)
@@ -47,7 +47,7 @@ print("\n\n\n")
 # ---- If encoutering start_array, then append item to the prefix of the next row, and pop it before seeing the end_array. 
 # ----, as the array is inside the start_array -- end_array
 print("More detailed: get the prefix, event and value")
-with open("/Users/zongyuxuan/Desktop/file_load_test/test.json", "r") as f:
+with open("/Users/zongyuxuan/Desktop/custom_ijson/test.json", "r") as f:
     parser = ijson.parse(f)
     for prefix, event, value in parser: 
         print(prefix, ",", event, ",", value)
@@ -55,7 +55,7 @@ print("\n\n\n")
 
 
 # even more basic parses # without prefix --> we need to do it on my own
-with open("/Users/zongyuxuan/Desktop/file_load_test/test.json", "r") as f:
+with open("/Users/zongyuxuan/Desktop/custom_ijson/test.json", "r") as f:
     parser = ijson.basic_parse(f)
     for event, value in parser: 
         print(event, ",", value)

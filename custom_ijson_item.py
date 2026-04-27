@@ -39,6 +39,6 @@ def custom_item(file, prefix):
     
 if __name__ == "__main__":
     prefix = "earth.europe.item"
-    with open("/Users/zongyuxuan/Desktop/file_load_test/test.json", "r") as f:
+    with open("/Users/zongyuxuan/Desktop/custom_ijson/test.json", "r") as f:
         for item in custom_item(f, prefix):
             print(item)
